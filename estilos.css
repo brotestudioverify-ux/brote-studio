@@ -2,7 +2,7 @@
 
 body {
   font-family: system-ui, sans-serif;
-  background: #0B3D2E;
+  background: #033226; /* mismo verde del fondo del logo */
   color: #FFFFFF;
 }
 
@@ -17,7 +17,7 @@ body {
   padding: 2rem;
 }
 
-.marca { color: #3DDC97; letter-spacing: .3em; text-transform: uppercase; }
+.logo { width: min(280px, 60vw); height: auto; }
 
 h1 { font-size: clamp(2rem, 6vw, 4rem); max-width: 16ch; }
 
